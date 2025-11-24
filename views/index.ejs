@@ -1,0 +1,40 @@
+<%- include("partials/header.ejs") %>
+<main>
+    <div class="content">
+        <% if(locals.form==1) { %>
+            <%- include("partials/form.ejs") %>
+        <% } %>
+         <% if(locals.form==2) { %>
+            <h2>Essays</h2>  
+            <% for(var i =0; i<topic.length;i++){ %>
+                <% var p="/essays/"+i; %>
+                <div class="essayBtn"> <a href= <%= p %>><h3><%= topic[i] %></h3></a></div>
+                <% } %>
+        <% } %>
+        <% if(locals.form==3) { %>
+        <%- include("partials/essay.ejs"); %>
+        <% } %>
+         <% if(locals.form==0) { %>
+         <% if(topic.length==0){ %>
+            <h2>Your Essays will Appear here</h2>
+            <% } else { %>
+            <h2>Essays</h2>  
+            <% } %>
+            <% for(var i =0; i<topic.length;i++){ %>
+                <% var p="/essays/"+i; %>
+                <div class="essayBtn"> <a href= <%= p %>><h3><%= topic[i] %></h3></a></div>
+                <% } %>
+        <% } %>
+        <% if(locals.l>=0) { %>
+
+            <%- include("partials/editForm.ejs") %>
+            <% } %>
+        <% if(locals.form=="about") {%>
+            <%- include("partials/about.ejs") %>
+            <% } %>
+        <% if(locals.form=="contact") {%>
+            <%- include("partials/contact.ejs") %>
+            <% } %>
+    </div>
+</main>
+<%- include("partials/footer.ejs") %>

@@ -1,0 +1,12 @@
+<h2><%=topic[c]%></h2>
+<hr>
+<p> <%= essay[c] %></p>
+ <% var route="/edit/"+c; console.log(route);%>
+
+<form class="updateBtn" action=<%=route%>>
+    <input type="submit" value="Update">
+</form>
+<% route="/delete/"+c+"?_method=Delete"; %>
+<form class="deleteBtn" action=<%= route %> method="POST">
+    <input type="submit" value="Delete" />
+</form>

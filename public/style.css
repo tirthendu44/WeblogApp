@@ -1,0 +1,89 @@
+html,body,main{
+    width: 100%;
+    height: 100%;
+
+}
+body{
+    display:flex;
+    flex-direction: column;
+    background-color: #96adda;
+
+
+}
+nav{
+    display: flex;
+    width: 99%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+     background-color: rgb(64, 64, 172);
+    border-radius: 10px;
+}
+.title{
+    margin-left: 1%;
+    color: white;
+}
+.list{
+    margin-right: 5%;
+    display: flex;
+    gap :20px;
+    justify-content: flex-end;
+
+}
+.btn a{
+    color: white;
+
+}
+.content{
+    width: 80%;
+    height: auto;
+    margin: 5% auto;
+    background-color: white;
+    border-radius: 7px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.form{
+    width: 400px;
+    height: 400px;
+    border-radius: 10px;
+    text-align: center;
+    margin: auto;
+    margin-top: 30px;
+    background-color: yellow;}
+
+    textarea{
+        height: 200px;
+    }
+label,input,textarea{
+    display: block;
+    width: 70%;
+    position: relative;
+    left: 15%;
+    margin-bottom: 10px;
+}
+.essayBtn{
+    width: 25%;
+    height: 50px;
+    display: block;
+    background-color: rgb(177, 162, 162);
+    border-radius: 5px;
+    margin: 2px;
+    
+    text-align: center;
+}
+.essayBtn>a{
+    text-decoration: none;
+   
+}
+.edit{
+    margin-top: 3px;
+}
+.updateBtn,.deleteBtn{
+    width: 20%;
+    margin-bottom: 4px;
+
+}
